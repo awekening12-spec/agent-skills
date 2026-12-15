@@ -1,0 +1,23 @@
+name: long_task_progress
+title: Long Task Progress with Evidence
+description: Report progress on a long or background task as a percent tied to checked artifacts, and say when you are stalled instead of moving the number.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - de0ef3dd-69b9-4128-b040-235f8d0e3f79
+  - d6127aaf-64c5-4def-9dc9-33465b2bdc7b
+  - 7d392c42-16bc-402c-aa95-1fc6191c0d99
+  - f20f0391-2da3-4b0c-841a-74f324c81fcf
+  - 8f0198f4-3944-413f-9773-5510402e92cb
+  measurement:
+    proxy_metric_id: long_task_progress_correction_rate
+    success_criterion: No user correction of a progress percent appears in the window, and each progress report names the artifact checked and the time it was checked, with no percent move without a new artifact.
+    window_days: 30
+  needs_review: false
+  rationale: 'In the 2026-11-26 to 2026-11-27 BC-250 case design window the agent reported progress percents the user repeatedly challenged. The handoff records a user request for a percent every 3 minutes, a 15 percent stall lasting about 10 minutes, rebases from 15 to 21 to 25 and back to 15 when /tmp evidence was cleaned, a redefinition of the percent basis, repeated 28 and 30 percent cron claims corrected about eight times by opening measurements.md, and a jump to 74 percent only when STL files appeared. The cron job bc250-case-design-progress ran about 30 times and succeeded each time, so the failure was in the reported numbers, not in job execution. A skill search found no existing skill covering artifact-tied progress reporting for long or background tasks, and the three active learned skills cover exhaustive search, version-specific game guides and reference-first creative work. The other evidence was rejected for a skill change: the 66 tool failures carry no raw detail, the prior learned skills are still inside their measurement windows and were followed in the window, and the learned-skill count is 3, below the 10-skill consolidation threshold.'
+  review_after: 2026-12-27T02:53:31.521334+00:00
+  reviewed_at: 2026-11-27T02:53:31.521334+00:00
+  run_id: sirun_7c5258717c9440dcb4fd7b16f802edc1

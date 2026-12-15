@@ -1,0 +1,24 @@
+name: game_guide_questions
+title: Game Guide Questions
+description: Answer questions about a modded or fan-made game from its version-specific guide, and say you do not know when the guide is silent.
+category: Learning and customization
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:f30eced7-f38a-42d7-8815-e98faabe9b63
+  - message:assistant-msg-4a6ff310-ef7e-44d4-84e3-fe151267fb74
+  - message:assistant-msg-88f4c0bb-731f-4430-aaaa-d6c09bc9c0ae
+  - message:assistant-msg-bee6ae7b-9b5d-4ada-8f05-83bc5d91999b
+  - message:assistant-msg-4cfb7d63-edb4-383d-2818-8d3d7007e1f3
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  measurement:
+    proxy_metric_id: game_guide_answer_correction_rate
+    success_criterion: No user correction of an inferred game-guide answer appears in the window, and game-guide answers cite a version-matched guide or state explicitly that the guide is silent.
+    window_days: 30
+  needs_review: false
+  rationale: 'The 2026-11-17 conversation window shows the same failure four times in one session: Valeria was placed at the Ecruteak gym by stage-order inference, the watering can was claimed from the flower shop by applying the original game mechanic to TRE, Whitney was placed in the gym when she was in the Radio Tower, and a badge hand-over claim about her crying was asserted without a source. The user corrected each one and said plainly not to infer. This is not a one-off: the same pattern occurred earlier with the Phantom evolution level, the Lugia catchability claim and the gym-lockup cause guess. The lesson already sits in the alignment synthesis, yet the pattern recurred the same day, so standing context alone did not prevent it. A skill search found no existing skill covering version-specific game-guide questions, so this is a new reusable method, not a duplicate. The deterministic candidates were rejected: the memory and relationships recurring failures and the handoff suppressions are objective-loop prompt and policy counts with no raw detail and no skill-shaped fix, and system prompts are out of scope for this loop. The single edit tool failure is isolated with no pattern behind it.'
+  review_after: 2026-12-18T02:24:31.159+00:00
+  reviewed_at: 2026-11-18T02:24:31.159+00:00
+  run_id: sirun_04263d9becab42428f4b0a913244c58a

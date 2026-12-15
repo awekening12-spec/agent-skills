@@ -1,0 +1,21 @@
+name: irreversible_bulk_deletion
+title: Irreversible Bulk Deletion
+description: Delete files, mail or records in bulk only after reconciling exact counts, ownership, exclusions and trash contents, and use it whenever a cleanup moves many items to trash or permanently deletes them, except personal-information forgetting, which belongs to the forget skill.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:926b61c9
+  - message:ea498fbf
+  - message:c063b9d2
+  measurement:
+    proxy_metric_id: bulk_deletion_reconciliation_rate
+    success_criterion: In the window, every bulk move to trash or permanent deletion shows before counts by category with ownership and exclusions, a separate inventory of pre-existing trash contents before any trash emptying, and after counts reconciled against the same categories, with no item outside the approved scope permanently deleted and no unexplained count difference. A window with no bulk deletion is inconclusive and is not grounds for retirement.
+    window_days: 60
+  needs_review: false
+  rationale: In the 2026-12-11 storage cleanup the user said to delete everything (message:926b61c9). The first Drive pass counted 1000 items at 71.88GB, but operating system files in that set were shared rather than owned, so deleting them freed nothing against usage of 28.86GB over a 15GB limit. After exclusions were applied, 66 items totaling 19.74GB were permanently deleted and usage reached 9.12GB (message:ea498fbf). In Gmail, with inbox at 27577 and sent at 114, batch trashing hit permission and quota failures, and the web route ended at inbox 0 and trash 0 with 7.19GB used, but the assistant then had to disclose that 9 conversations including sent items already sitting in trash had been permanently emptied, with sent falling from 114 to 105 and the origin unclear (message:c063b9d2). The mechanism is scope accounting, not connector operation. Shared items were counted as freeing space, trash emptying was treated as part of the cleanup instead of a separate irreversible action over pre-existing trash contents, and completion was reached before before and after counts were reconciled per category including exclusions. Skill search found no existing skill covering bulk deletion reconciliation, email_management covers mailbox work without this gate, and the six active learned skills cover search, game guides, progress, print delivery, creative references and remote troubleshooting, below the consolidation threshold. The skill explicitly excludes personal-information forgetting and defers to the system forget skill (/opt/muse/skills/forget/SKILL.md), whose no-recoverable-trash and no-copy rules govern that cleanup, so its trash and archive steps apply only to storage or clutter removal. Other window evidence was not stacked. Room boundary, scope anchoring and auth lockout corrections already sit in standing alignment context or the remote troubleshooting skill, scheduled jobs in the packet all succeeded with zero failed cron runs, and the terminal tool and subagent failures carry tool names and call ids with no raw detail and no skill shaped pattern.
+  review_after: 2027-02-10T02:26:06.962229+00:00
+  reviewed_at: 2026-12-12T02:26:06.962229+00:00
+  run_id: sirun_456c9014400642aab5abeba6186ebd16

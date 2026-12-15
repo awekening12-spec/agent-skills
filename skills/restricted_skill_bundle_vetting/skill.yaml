@@ -1,0 +1,32 @@
+name: restricted_skill_bundle_vetting
+title: Criteria Based Skill Bundle Vetting
+description: Vet existing third party skills against stated criteria such as serverless use or a restricted company mailbox by checking original prerequisites and each full dependency closure, dropping any candidate with an exclusion reason, and confirming the exact included count and excluded list before sending.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-01a271df-a47a-7e43-b4e7-e4b5143b06e8
+  - message:41f94c0b-bd0b-455b-966b-e2347d7eb2d9
+  - message:2f958417-b503-4ac9-b244-ec4385c60910
+  - message:assistant-msg-01a271fe-318d-7339-adf0-f65903726a32
+  - message:3b01e0ca-1115-4bc9-8852-41be963f3b6b
+  - message:a4b5031c-3e0a-4b6e-8196-95e1804f8d6d
+  - message:assistant-msg-01a27200-5e2e-71d6-9acd-553bb6b0dd98
+  - message:4fbcedd4-da1b-4302-90b1-51f80bd33d99
+  - message:95a3f1b8-9e9c-4c21-94a1-2a6867ea347c
+  - message:assistant-msg-01a2779b-e1cf-77f4-b15f-55d6280ebdbc
+  - message:assistant-msg-afcbc14b-674f-a7c9-c45a-b80df164a00f
+  - message:fbb722d6-534c-45d9-ab82-e8351e5290ac
+  - message:bf8afab2-34c2-430e-abf6-a7fb1791ee20
+  - message:assistant-msg-01a277af-6ad1-753e-90c1-38b90be28e7b
+  measurement:
+    proxy_metric_id: restricted_skill_bundle_resend_rate
+    success_criterion: In the window, every claim that a candidate meets a stated criterion such as serverless use rests on its original prerequisites and metadata rather than a catalog summary or output format, every restricted or company mailbox skill bundle shows included candidates with exact attachments and excluded candidates with reasons and gets confirmation of the exact count before sending, no sent candidate has a CDN, script, binary, install command, external link or missing needed dependency anywhere in its inspected files, and no bundle needs a correction because a criterion or dependency was inspected only after presenting or sending. A window with no such claim or bundle is inconclusive and is not grounds for retirement.
+    window_days: 60
+  needs_review: false
+  rationale: Update after the 2026-12-15 recurrence inside this skill's measurement window. The agent first claimed three ontology skills needed no server (message:assistant-msg-01a2779b-e1cf-77f4-b15f-55d6280ebdbc), then had to correct that only one stood alone without a server or scripts after the originals were checked, because one carried a network flag with web viewer and endpoint or database tooling and another required a running service despite its file based output (message:assistant-msg-afcbc14b-674f-a7c9-c45a-b80df164a00f). Later the same day the user asked for related skills to be vetted and sent together (message:fbb722d6-534c-45d9-ab82-e8351e5290ac) and added a three only limit fourteen seconds later (message:bf8afab2-34c2-430e-abf6-a7fb1791ee20), but four more had already been sent for a total of five with no pre send list or count confirmation, and the sent mail could not be recalled (message:assistant-msg-01a277af-6ad1-753e-90c1-38b90be28e7b). The existing skill already required full package inspection and a pre send list, so the gaps were scope and approval reading. Its description named only a restricted or company mailbox, so a serverless criterion claim could bypass it, and an explicit send instruction for an unnamed class was treated as approval of whatever set vetting produced. This update names stated criteria such as serverless use in the description, requires checking original prerequisites, network flags, allowed tools and external viewer, endpoint, database or running service requirements, states that file based output does not prove a serverless workflow, and makes a class request without exact names or count approval to vet only until the exact included names and count are confirmed. Skill search again surfaced this managed skill first for serverless third party skill vetting, with custom_connector_setup covering service connection rather than candidate vetting, so this is a correction to the existing method rather than a new skill. Other window evidence was not stacked. A nonexistent cafe branch was self corrected the same day and place_discovery already promises verified locations and hours, and the seven terminal tool failures carry tool names and call ids with no raw detail and no skill shaped pattern. Eight active learned skills stay below the consolidation threshold and no amendments or recovered notes await review.
+  review_after: '2027-02-13T18:56:00.000000+00:00'
+  reviewed_at: '2026-12-15T18:56:00.000000+00:00'
+  run_id: sirun_1797277399393

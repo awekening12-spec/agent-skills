@@ -1,0 +1,30 @@
+name: print_ready_model_delivery
+title: Print-Ready Model Delivery
+description: Verify a 3D model mesh, model in any supports a Handy cloud print structurally needs, and show a highlighted preview before MakerWorld upload or Bambu Handy printing, for any STL or 3MF headed to a printer, a print profile, or a failed cloud slice.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:cf262ddf-544b-41ec-8345-3f7ed5568831
+  - message:assistant-msg-6344e090-30e7-4837-87f9-566ebe70d184
+  - message:assistant-msg-8d6ad94a-f6a4-4618-8f0d-abce2f956044
+  - message:48e040ae-218f-49a4-9d78-64ccfc2ff922
+  - message:e2513b6b-dc15-4ecf-aaae-ca9632e44209
+  - message:3074c6f2-8d71-4566-9104-78246530aa3c
+  - message:33a6f82b-c6a6-4b04-93b2-b0231a410a65
+  - message:b02b7ab9-65db-4caa-b796-c59fefe54fc4
+  - message:b76ad0b3-14c3-406d-a297-ae586e9016f6
+  - message:1b98f551-fd0d-4491-b97f-5b475d2116ff
+  - message:3f6a664f-37bb-402d-943c-129ff394c172
+  - ~/workspace/custom-skills/print_ready_model_delivery/SKILL.md rev 73199dd423279539c23fbcbba9d395b2b19d827ec0828d888a8121ecb7db0092
+  measurement:
+    proxy_metric_id: print_delivery_cloud_support_drop_rate
+    success_criterion: In the window, every Handy cloud delivery with a structurally required support models that support into the part with breakaway tabs and reports trimesh watertight, component count and bounding box values, no print loses a required pillar or support because the cloud dropped slicer generated supports, and every repaired model is shown with a highlighted preview and explanation before upload with no unrequested features added. A window with no print delivery is inconclusive and is not grounds for retirement.
+    window_days: 60
+  needs_review: false
+  rationale: 'This corrects the managed print_ready_model_delivery skill (rev 73199dd423279539c23fbcbba9d395b2b19d827ec0828d888a8121ecb7db0092, reviewed 2026-12-06T02:20:49Z) with evidence that postdates its install, rather than re-proposing it unchanged. Its current guidance defaults Handy cloud slicing to normal auto supports, but after install the cloud dropped supports that local slicing had generated (message:cf262ddf-544b-41ec-8345-3f7ed5568831, admitted in message:assistant-msg-8d6ad94a-f6a4-4618-8f0d-abce2f956044 after first being wrongly explained as hidden behind the body in message:assistant-msg-6344e090-30e7-4837-87f9-566ebe70d184), the user cancelled over wasted filament (message:48e040ae-218f-49a4-9d78-64ccfc2ff922), and a later version that removed embedded walls for default slicer supports again printed without its pillars on 2026-12-07 (message:e2513b6b-dc15-4ecf-aaae-ca9632e44209), forcing a revert to embedded guide and bridge supports. The same repair loop showed three delivery gaps the skill does not cover: the assistant misread which part broke until corrected (message:3074c6f2-8d71-4566-9104-78246530aa3c, with the fused guide and dirty joint in message:33a6f82b-c6a6-4b04-93b2-b0231a410a65 and the clean seam and easy breakaway requirement in message:b02b7ab9-65db-4caa-b796-c59fefe54fc4), added unrequested cut slots (message:b76ad0b3-14c3-406d-a297-ae586e9016f6), and uploaded a repair before explaining it (message:1b98f551-fd0d-4491-b97f-5b475d2116ff, highlighted image first in message:3f6a664f-37bb-402d-943c-129ff394c172). The update keeps the existing mesh gate, MakerWorld and triage method, replaces the normal auto default for required regions with modeled-in breakaway supports and a pushback rule, and adds the defect naming, scope and preview-before-upload gates. Skill search confirms this managed skill is the only delivery skill and the parametric CadQuery skills cover design only, connector search found no MakerWorld or Handy connector, learned skills number 5 and stay below the consolidation threshold, recovered notes are already retired, and scheduled jobs all succeeded, so no second change is proposed.'
+  review_after: 2027-02-05T02:20:34.733065+00:00
+  reviewed_at: 2026-12-07T02:20:34.733065+00:00
+  run_id: sirun_b78acb0f8e35423fb765cc5793b1582d

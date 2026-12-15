@@ -1,0 +1,47 @@
+{
+  "mesh": {
+    "nodes": 573,
+    "elements": 1742,
+    "element": "P2",
+    "size_mm": 4.0,
+    "dofs": 10170
+  },
+  "bc": {
+    "fixed_facets": 38
+  },
+  "static": {
+    "load_area_mm2": 200.0000000000004,
+    "force_N": [
+      0.0,
+      0.0,
+      -500.0
+    ],
+    "max_disp_mm": 1.4383234172771067,
+    "max_disp_location": [
+      100.0,
+      2.0,
+      10.0
+    ],
+    "max_von_mises_MPa": 150.90419217330245,
+    "p99_von_mises_MPa": 142.0530253525071,
+    "max_vm_element_centroid": [
+      1.6725526292006219,
+      -5.2853529781103425,
+      9.296171871025496
+    ],
+    "applied_sum_N": [
+      0.0,
+      0.0,
+      -500.0
+    ],
+    "reaction_sum_N": [
+      -5.67297320230864e-11,
+      1.901477197918666e-09,
+      499.999999995244
+    ],
+    "equilibrium_error_pct": 1.024463442142966e-09
+  },
+  "files": [
+    "test/run1_vm.png"
+  ]
+}
