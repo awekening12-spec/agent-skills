@@ -21,6 +21,13 @@ Each skill is a folder with a `SKILL.md` that an agent loads when the task match
 | [verification-before-completion](skills/verification-before-completion/) | Verify before claiming work is complete, fixed, or passing. Use before any completion report, merge, upload, or print start. |
 | [where-were-we](skills/where-were-we/) | Re-ground a stale or compacted chat or project: what is open, who owns it, one next step. Use when resuming after a break, compaction, or a long thread. |
 
+| [bc250-cachyos-setup](skills/bc250-cachyos-setup/) | BC-250 on CachyOS: 40CU kernel unlock, UMA/VRAM split, MeiMeiDXE BIOS/SMU verification, core-unlock reboot behavior. |
+| [bc250-palworld-korean-fix](skills/bc250-palworld-korean-fix/) | Fix Palworld Korean glyphs rendering as white boxes under Proton via Slate font atlas settings in Engine.ini. |
+| [bc250-temp-fan-monitoring](skills/bc250-temp-fan-monitoring/) | SSH temperature/fan monitoring for BC-250: sensor resolution by driver name, polling-hook design, fan-cap decision rules. |
+| [bc250-gamescope-troubleshooting](skills/bc250-gamescope-troubleshooting/) | Diagnose BC-250 gamescope SIGABRT deaths from journal/coredump evidence; UMA and sg_display trade-offs. |
+| [bc250-power-control](skills/bc250-power-control/) | BC-250 PSU control: Nano clone CH340 DTR reset trap, PS_ON optocoupler watchdog, NE555 latching breakout auto power-off. |
+| [bc250-case-watercooling](skills/bc250-case-watercooling/) | BC-250 watercooling case/AIO selection with Metalfish Flex PSU: pump height limits, bed-size reality, PSU warnings. |
+
 ## License
 
 MIT. `2d-to-3d` is adapted from Kayforkind/skill-slice `3d-image-to-model` (MIT), with attribution in its SKILL.md.
