@@ -1,3 +1,8 @@
+---
+name: reference-first-creative
+description: Get a visual reference and a chosen direction before generating finished variants for open-ended creative work where taste decides success.
+---
+
 # Reference First Creative Work
 
 ## Ask for a reference before you generate

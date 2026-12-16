@@ -1,3 +1,8 @@
+---
+name: exhaustive-search
+description: Search a category in rounds until coverage is accounted for, verify original release dates before calling finds recent or new, and report confirmed finds with counts and gaps without claiming completeness you have not earned.
+---
+
 # Exhaustive Search with Evidence
 
 ## Define coverage before you search

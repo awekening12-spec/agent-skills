@@ -1,3 +1,8 @@
+---
+name: long-task-progress
+description: Report progress on a long or background task as a percent tied to checked artifacts, and say when you are stalled instead of moving the number.
+---
+
 # Long Task Progress with Evidence
 
 ## Define milestones from verifiable artifacts before you start

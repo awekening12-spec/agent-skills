@@ -1,3 +1,8 @@
+---
+name: print-ready-model-delivery
+description: Verify a 3D model mesh, model in any supports a Handy cloud print structurally needs, and show a highlighted preview before MakerWorld upload or Bambu Handy printing, for any STL or 3MF headed to a printer, a print profile, or a failed cloud slice.
+---
+
 # Print-Ready Model Delivery
 
 ## Verify the mesh before delivery

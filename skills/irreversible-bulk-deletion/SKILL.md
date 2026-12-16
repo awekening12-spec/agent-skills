@@ -1,3 +1,8 @@
+---
+name: irreversible-bulk-deletion
+description: Delete files, mail or records in bulk only after reconciling exact counts, ownership, exclusions and trash contents, and use it whenever a cleanup moves many items to trash or permanently deletes them, except personal-information forgetting, which belongs to the forget skill.
+---
+
 # Irreversible Bulk Deletion
 
 ## Stay inside the boundary

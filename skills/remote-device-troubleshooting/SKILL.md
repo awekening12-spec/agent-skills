@@ -1,3 +1,8 @@
+---
+name: remote-device-troubleshooting
+description: Diagnose a problem on the user's own device or live session from read only state, a tried list ledger and one approved change at a time, and use it whenever troubleshooting a computer, game, shell or running agent with the user.
+---
+
 # Remote Device Troubleshooting
 
 ## Capture the actual state before you diagnose

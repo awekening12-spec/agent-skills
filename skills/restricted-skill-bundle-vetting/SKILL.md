@@ -1,3 +1,8 @@
+---
+name: restricted-skill-bundle-vetting
+description: Vet existing third party skills against stated criteria such as serverless use or a restricted company mailbox by checking original prerequisites and each full dependency closure, dropping any candidate with an exclusion reason, and confirming the exact included count and excluded list before sending.
+---
+
 # Restricted Skill Bundle Vetting
 
 ## Find existing skills before judging them

@@ -1,3 +1,8 @@
+---
+name: game-guide-questions
+description: Answer questions about a modded or fan-made game from its version-specific guide, and say you do not know when the guide is silent.
+---
+
 # Game Guide Questions
 
 ## Check the version specific guide first
